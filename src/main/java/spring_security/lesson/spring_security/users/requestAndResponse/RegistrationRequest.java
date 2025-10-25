@@ -1,4 +1,4 @@
-package spring_security.lesson.spring_security.users;
+package spring_security.lesson.spring_security.users.requestAndResponse;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;

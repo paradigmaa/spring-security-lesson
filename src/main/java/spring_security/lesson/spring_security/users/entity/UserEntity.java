@@ -1,11 +1,8 @@
-package spring_security.lesson.spring_security.users;
+package spring_security.lesson.spring_security.users.entity;
 
 import jakarta.persistence.*;
-import org.springframework.security.core.GrantedAuthority;
-import org.springframework.security.core.userdetails.UserDetails;
-
-import java.util.Collection;
-import java.util.List;
+import spring_security.lesson.spring_security.users.requestAndResponse.RegistrationRequest;
+import spring_security.lesson.spring_security.users.requestAndResponse.UserRole;
 
 @Entity
 @Table(name = "users")

@@ -1,12 +1,12 @@
-package spring_security.lesson.spring_security.security;
+package spring_security.lesson.spring_security.users.service;
 
 import org.springframework.security.core.userdetails.User;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Component;
-import spring_security.lesson.spring_security.users.UserEntity;
-import spring_security.lesson.spring_security.users.UserRepository;
+import spring_security.lesson.spring_security.users.entity.UserEntity;
+import spring_security.lesson.spring_security.users.repository.UserRepository;
 
 @Component
 public class CustomUserDetailsService implements UserDetailsService {
